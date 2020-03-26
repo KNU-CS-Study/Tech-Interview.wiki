@@ -18,8 +18,8 @@ Welcome to the CS-Study wiki!
 - Pull request를 할 때 Assign, Issue, label, project 추가해서 올려주기
 
 ## 정기 회의시
-- 직접 합치고
-- 문제 합치기
+- 직접 합치기
+- 문제 내기
 
 ## 문제  
 - 금, 토 1문제 ~ 2문제
