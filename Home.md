@@ -1,6 +1,6 @@
-Welcome to the CS-Study wiki!
+Welcome to the Tech-Interview wiki!
 
-# CSstudy
+# Tech-Interview
 
 ## Document 양식
 -  블로그 게시물처럼 의미있고 질좋게 해주기
@@ -8,23 +8,12 @@ Welcome to the CS-Study wiki!
 -  효율성
 -  직접 구현한다면 어떤식으로 할지
 
-## 회의 방식
--  질문과 대답, 질문 5개 정도 정해서
--  서로 물어보고 대답 -> 화이트 보드, 답변해주는 양식, 질문을 만든사람이 물어보고 모른다고 하면 대답
-
-## branch 순서
+## Branch 순서
 - master branch에 개인 branch유지
 - 개인 branch를 만들어서 수정
 - Pull request를 할 때 Assign, Issue, label, project 추가해서 올려주기
 
-## 정기 회의시
-- 직접 합치기
-- 문제 내기
-
-## 문제  
-- 금, 토 자기 공부 내용 정리
-- 일 다른 자료 검토
-- 월 회의 
-- 월, 화 자기 공부 내용 정리
-- 수 다른 자료 검토, 면접 준비
-- 목 회의 및 실전 면접
+## 새로 내용을 추가할 때?
+- 관련 주제로 Label 붙여주기
+- 해당 디렉토리 안에 폴더를 생성하고 README.md를 만들어서 설명을 넣어주기
+- 상위 디렉토리의 README.md에서 주제 업데이트 해주기
